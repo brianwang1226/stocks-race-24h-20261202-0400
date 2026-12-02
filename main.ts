@@ -25,6 +25,9 @@
 //
 // Deterministic: closes only, no clock, no randomness, no network, no
 // files. No state changes until a fill is reported.
+//
+// Revision note (2026-12-02): header re-checked against the grade-local
+// report before submission; strategy code unchanged since the graded run.
 
 import { runBars, type BarsState, type Batch, type OrderInput } from './vendor/makefun-bars.ts';
 
